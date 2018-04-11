@@ -709,3 +709,65 @@ count 'employee'
 truncate 'employee'
 
 scan 'employee'
+
+
+==================================
+
+
+
+Why chathur varna facet of Vedic Brahmanism is a doomed concept ?
+
+In this essay, the reference to Sanaatan Dharma, Smirti and vedic references are termed under one umbrella called Vedic Brahmanism and Hinduism as a collective word
+coined by religious and late political establishment. 
+
+Theory of creation and the associated metaphysics are the cornerstone of any established religious institution. In the branched out Abrahamic religion, the theory of creation is 
+-Man centric but no class between them-
+
+The vedic brahminism take on creationism by portraying god classifying people into four different varnas.  Mere superficial attempt to elucidate that varnas are classification 
+by occupation will be a futile attempt, if one attempts to read Manu smriti. 
+
+Not just by varnas, Manu smriti the book that felicitates Sanaatan dharma classifies a women as sudra and what a upper class men can and cannot do with lower class women. There is no class in women - all are sudras !
+
+Many of Hindus would not mind the authority of vedas without realising their life is bounded by the upper caste (class) subjects who from birth to death, marriage to social
+
+
+Caste Name as Surname
+
+
+
+
+
+
+Pandey enum oru prestitute. 
+
+Rangaraj Pandey. Moothha pathirikaiyaalar from Thanthi TV, ethaunai prabalangal, evalavu issues, ennenna news, yepperpatta aatral. 
+
+Moodhathayar Vetroru maanilathavar - aanaal nerthi aana thamizh, oodagathil oru marukka pada mudiyaadha talent. 
+
+Aanal - yen ungalai neriyaalar endru kooramal - ivar oru prestitute endra ennam makkal manadhilum, podhu pudhiyilum ulladhu nu endra kelviyai keteengala ? 
+
+Paandey naa - nalla madaki madaki kepparu, endha oru issuevayum - yaaaridamum naala nagaichuvai kalandhu, sila murai sukkuendru ketkum kelvigal - thamizhagathai thiruppu paarka vaithadhu. 
+
+
+
+
+
+‘ 1. Maruta makkal or tribes of ploughmen (ulavar) inhabiting fertile, well-
+watered tracts (panai) and living in villages called ur,
+ 2. Kuravar makkal (or hill people who are foresters, make charms, and tell
+ fortunes and may come out of the forest to work in the panai,
+ 3. Mullai makkal (or pastoralists, also called ayar (cowmen), kovalar
+ (shepherds), and idaiyar (cowherd or shepherd),
+ 4. Neytal makkal ( or fishing people living in large coastal villages called
+ pattinam or small ones called pakkam, and
+ 5. Palai makkal or people of the dry plains called eyinar. maravar, and veIar
+ who are hunters of both the dry plains and the forest.’
+ 
+ 
+
+
+
+
+
+
+
