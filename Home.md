@@ -1,5 +1,12 @@
 Welcome to the neutrino wiki!
 
+
+http://www.jamesbowman.me/post/socratic-questions-revisited/
+
+https://www.ncsc.gov.uk/guidance/implementing-cloud-security-principles
+
+
+
 SANATANA DHARMA BOOK 
 http://www.rarebooksocietyofindia.org/book_archive/196174216674_10152693130586675.pdf
 
