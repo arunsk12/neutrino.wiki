@@ -1,5 +1,12 @@
 Welcome to the neutrino wiki!
 
+Food
+Home Office
+Mileage 
+Train Travel
+Director Gift
+
+
 
 http://www.jamesbowman.me/post/socratic-questions-revisited/
 
