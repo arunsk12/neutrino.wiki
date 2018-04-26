@@ -20,11 +20,12 @@ Welcome to the neutrino wiki!
 	
 7. Sharpen the saw if you want to keep sawing. 
 
-Food
-Home Office
-Mileage 
-Train Travel
-Director Gift
+
+**Food**
+**Home Office**
+**Mileage **
+**Train Travel**
+**Director Gift**
 
 
 
