@@ -1,5 +1,25 @@
 Welcome to the neutrino wiki!
 
+1. Be proactive and take control of your life. 
+	Between stimulus and response you have the freedom to choose.
+
+2. Begin with an end in mind. 
+	Visual anticipation - Write a mission statement and integrate in your life. 
+	
+3. Put first thing first - 2 X 2 Matrix (important / urgent)
+
+4. Think Win-Win.
+	Emotional bank account. Deposit effort, time and good will. Be ready to apologise - it takes courage and character !
+
+5. Seek first to understand, then to be understood. 
+	Empathetic listening. Look at doctors !
+	Most people do not listen with an intent to understand but to reply.
+	
+6. Synergize by treating others with openness and respect. 
+	Create a respectful, creative and productive culture. 
+	
+7. Sharpen the saw if you want to keep sawing. 
+
 Food
 Home Office
 Mileage 
