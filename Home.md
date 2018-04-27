@@ -10,7 +10,7 @@ They had a better plan, an ingenious one - by not letting the cattle graze a par
 
 ***
 
-A shaman told this story to his clan in the movie Apocalypto. 
+Man felt very lonely long long ago. He went to the elephant and asked for its strength and the elephant gave it. After a while he is still restless. So he went to the vulture and asked for its tenacity. The vulture gave it to him but he still felt anxious. He went to the night owl, fish, ant and many more but his ailment never disappeared. The baby sparrow watching all this curiously and asked mama sparrow that why man is suffering like this and the mama sparrow replied, "He is never content with what he needs but works on his wants - that's why he is in agony !"
 
 
 
