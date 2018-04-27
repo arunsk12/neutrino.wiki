@@ -8,6 +8,13 @@ Himalayan people worried about the recent snow leopard activity, apparently a lo
 
 They had a better plan, an ingenious one - by not letting the cattle graze a part of mountain, so the blue horned mountain goat get enough for food and live to become a natural prey for the snow leopard. BTW, the mother said - I want my daughter and her children to see the snow leopard. Loosening the nature chain is silly ! 
 
+***
+
+A shaman told this story to his clan in the movie Apocalypto. 
+
+
+
+
 
 Welcome to the neutrino wiki!
 
