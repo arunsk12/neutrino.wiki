@@ -1,6 +1,8 @@
 TEMP NOTES
 
-https://stackoverflow.com/questions/30046996/how-much-memory-and-vcore-allocated-on-hadoop-yarn
+Using block chain in democracy
+
+
 
 
 
