@@ -1,3 +1,10 @@
+TEMP NOTES
+
+https://stackoverflow.com/questions/30046996/how-much-memory-and-vcore-allocated-on-hadoop-yarn
+
+
+
+
 Welcome to the neutrino wiki!
 
 1. Be proactive and take control of your life. 
