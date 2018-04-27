@@ -2,9 +2,11 @@ TEMP NOTES
 
 Using block chain in democracy
 
+What's yours is definitely yours !
 
+Himalayan people worried about the recent snow leopard activity, apparently a loss of cattle will be equivalent 2 months of a person's salary. If not cattle then it could be a likely danger of losing a person in the community. A young mother with her 5 month old baby mentioned the village chief took the right decision not to endanger the wild animal. 
 
-
+They had a better plan, an ingenious one - by not letting the cattle graze a part of mountain, so the blue horned mountain goat get enough for food and live to become a natural prey for the snow leopard. BTW, the mother said - I want my daughter and her children to see the snow leopard. Loosening the nature chain is silly ! 
 
 
 Welcome to the neutrino wiki!
