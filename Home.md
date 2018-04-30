@@ -2,6 +2,12 @@ TEMP NOTES
 
 Using block chain in democracy
 
+Block chain - the new kid in the block, the technology which besots with the idea of responsible and sustainable banking. A demagogue which is going to transform the industry or a populist propaganda that will fade eventually ? The answer lies in the horizon. My attempt is not to evaluate the technological front but how this principle applied to the facades of participatory democracy. 
+
+
+
+
+
 What's yours is definitely yours !
 
 Himalayan people worried about the recent snow leopard activity, apparently a loss of cattle will be equivalent 2 months of a person's salary. If not cattle then it could be a likely danger of losing a person in the community. A young mother with her 5 month old baby mentioned the village chief took the right decision not to endanger the wild animal. 
