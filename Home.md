@@ -6,9 +6,7 @@ Block chain - the new kid in the block, the technology which besots with the ide
 
 Block chain in a nutshell is a concept of asserting a transaction using distributed ledgers. A transaction between two parties will be validated using an open, distributed ledger in a peer-to-peer network to facilitate openness and decentralization to avoid the power-centric consortium and to promote transparency. 
 
-A transaction is valid only when multiple peers validate and the updated transaction details are redistributed to the ledgers **
-
-2008 Sub prime crisis, Water sharing, theology (misogynist pig) !
+A transaction is valid only when multiple peers validate and the updated transaction details that are redistributed to back to the ledgers which will ensure the consistency of the transaction. 
 
 This concept will be of great benefit in solving in financial, accounting or banking domains but how can this principle apply in democracy - a political system to benefit the lives around us and in other vertical such as agriculture, psychology or even theology.
 
@@ -20,9 +18,13 @@ Governance - Policy timeline, implementation, benefits reaching the common man.
 
 Public ledger holding policy details in the form of user story as transactions, implementation timeline as transaction and the benefits signed off by a participatory democratic body. 
 
+Civil society
+
 opaqueness 
 
+2008 Sub prime crisis, Water sharing, theology (misogynist pig) !
 
+If not participatory, it has to be a grassroot democracy. 
 
 
 
