@@ -4,9 +4,11 @@ Block chain to savour democracy
 
 Block chain - the new kid in the block, the technology which besots with the idea of responsible and sustainable banking principles. A demagogue which is going to transform the industry or a populist propaganda that will fade eventually is a time-tell-tale. The answer lies in the horizon and my attempt is not to evaluate the technological front of block chain but how this principle can be applied to the facades of participatory democracy. 
 
-Block chain in a nutshell is a concept of asserting a transaction using distributed ledgers. A transaction made between two parties will be validated using an open, distributed ledger in a peer-to-peer network to facilitate openness and decentralization to avoid the power-centric consortium and to promote transparency. This concept will be of great benefit in solving in financial, accounting or banking domains but how can this principle apply in democracy - a political system to benefit the lives around us and in other vertical such as agriculture, psychology or even theology.
+Block chain in a nutshell is a concept of asserting a transaction using distributed ledgers. A transaction between two parties will be validated using an open, distributed ledger in a peer-to-peer network to facilitate openness and decentralization to avoid the power-centric consortium and to promote transparency. This concept will be of great benefit in solving in financial, accounting or banking domains but how can this principle apply in democracy - a political system to benefit the lives around us and in other vertical such as agriculture, psychology or even theology.
 
 Social welfare the corner stone of a democracy is parallelised by many a traits but the predominant factor that jeopardise in democracy and the bird in hand - participatory democracy. If we use the Venn diagram and assume the three major circles are by and large with the policy implementation, corruption/crony-capitalism and welfare and benefits not reaching the last mile. 
+
+How Blockchain can solve this issue and benefit 
 
 
 
