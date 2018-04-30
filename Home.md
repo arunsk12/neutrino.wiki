@@ -4,6 +4,11 @@ Using block chain in democracy
 
 Block chain - the new kid in the block, the technology which besots with the idea of responsible and sustainable banking. A demagogue which is going to transform the industry or a populist propaganda that will fade eventually ? The answer lies in the horizon. My attempt is not to evaluate the technological front but how this principle applied to the facades of participatory democracy. 
 
+Block chain in a nutshell is a concept of asserting a transaction with distributed ledger. A transaction made between two parties will be validated using an open, distributed ledger in a peer-to-peer network to facilitate openness and decentralization to avoid the power centric consortium and to promote transparency. This concept will be of great benefit in solving in financial, accounting or banking domains but how can this principle apply in democracy - a political system to benefit the lives and in other vertical such as agriculture, psychology or even theology.
+
+   
+
+
 
 
 
