@@ -8,7 +8,24 @@ Block chain in a nutshell is a concept of asserting a transaction using distribu
 
 Social welfare the corner stone of a democracy is parallelised by many a traits but the predominant factor that jeopardise in democracy and the bird in hand - participatory democracy. If we use the Venn diagram and assume the three major circles are by and large with the policy implementation, corruption/crony-capitalism and welfare and benefits not reaching the last mile. 
 
-How Blockchain can solve this issue and benefit 
+Blockchain can solve this issue and put a dot to the 2000 years old problem. The root of a society benefits from the five elements in the form of production, using the production to yield, saving the yield to monetize and using the money for the welfare of the society. 
+
+Governance - Policy timeline, implementation, benefits reaching the common man. 
+
+Public ledger holding policy details in the form of user story as transactions, implementation timeline as transaction and the benefits signed off by a participatory democratic body. 
+
+opaqueness 
+
+
+
+
+
+
+
+
+
+
+
 
 
 
