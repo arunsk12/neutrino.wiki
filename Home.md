@@ -12,9 +12,11 @@ This concept will be of great benefit in solving in financial, accounting or ban
 
 Social welfare the corner stone of a democracy is parallelised by many a traits but the predominant factor that jeopardise in democracy and the bird in hand - participatory democracy. If we use the Venn diagram and assume the three major circles are by and large with the policy implementation, corruption/crony-capitalism and welfare and benefits not reaching the last mile. 
 
-Blockchain can solve this issue and put a dot to the 2000 years old problem. The root of a society benefits from the five elements in the form of production, using the production to yield, saving the yield to monetize and using the money for the welfare of the society. 
+Blockchain can solve this issue and put a dot to the 2000 years old problem. The root of a society benefits from the five elements in the form of production, using the production to yield, saving the yield to monetize and using the resource for the welfare of the society. 
 
-Governance - Policy timeline, implementation, benefits reaching the common man. 
+For any project which the govt proposes supposedly have a timeline and implementation plan. The project plan along with the details from supplier details, contractors involved, invoices, accounts etc are stored in the distributed ledger for transparent governance. 
+
+The goverments ledger will be updated along with the 
 
 Public ledger holding policy details in the form of user story as transactions, implementation timeline as transaction and the benefits signed off by a participatory democratic body. 
 
