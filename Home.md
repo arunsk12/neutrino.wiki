@@ -2,7 +2,7 @@ TEMP NOTES
 
 Block chain to savour democracy
 
-Block chain - the new kid in the block, the technology which besots with the idea of responsible and sustainable banking principles. A demagogue which is going to transform the industry or a populist propaganda that will fade eventually is a time-tell-tale. The answer lies in the horizon and my attempt is not to evaluate the technological front of block chain but how this principle can be applied to the facades of participatory democracy. 
+Block chain - the new kid in the block, the technology which complements the idea of transparent and effective governance. Is this a demagogue which is going to transform the industry or a mere populist propaganda that will fade eventually is a time-tell-tale. The answer lies in the horizon and my attempt is not to evaluate the technological front of block chain but how this principle can be applied to the facades of participatory democracy. 
 
 Block chain in a nutshell is a concept of asserting a transaction using distributed ledgers. A transaction between two parties will be validated using an open, distributed ledger in a peer-to-peer network to facilitate openness and decentralization to avoid the power-centric consortium and to promote transparency. 
 
