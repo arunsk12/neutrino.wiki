@@ -227,6 +227,11 @@ Why educating is important ?
 
 
 https://www.panuval.com/aptm - ***
+
+https://www.udumalai.com/sidha-vaithiya-sinthamani.htm
+https://www.udumalai.com/aasaarak-kovai-naanmanikadigai.htm
+https://www.udumalai.com/raavana-kaaviyam.htm
+
 https://www.amazon.in/Volga-Ganga-Victor-Kierman/dp/8177693093
 
 * Indian constitution.
