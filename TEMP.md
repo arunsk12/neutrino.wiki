@@ -1,0 +1,1 @@
+https://cloud.google.com/sdk/gcloud/reference/dataproc/jobs/submit/hive
