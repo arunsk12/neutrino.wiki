@@ -399,11 +399,10 @@ Chakra and her magic chalk by Aran
 	Wonders :
 		Foot Kolam - butterflies.
 		Sozhi to tulip bulbs.
+                Pebble to emerald
 		Water wave - washing in troubled fish.
 		Peacock - cloud - feather.
 		Dhaayam - Tamarind seed.
-		
-
 
 set hive.exec.parallel=true;
 set mapred.compress.map.output=true;
